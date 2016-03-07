@@ -11,8 +11,8 @@ init git:
 
 `$git init`
 
-`git add -A`
+`$git add -A`
 
-`git commit -m "Initialize repository"`
+`$git commit -m "Initialize repository"`
 
 
