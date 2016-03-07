@@ -9,10 +9,10 @@ create app:
 
 init git:
 
-`$git init`
-
-`$git add -A`
-
-`$git commit -m "Initialize repository"`
+```
+$git init
+$git add -A
+$git commit -m "Initialize repository"
+```
 
 
