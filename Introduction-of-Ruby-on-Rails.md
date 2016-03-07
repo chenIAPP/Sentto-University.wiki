@@ -5,7 +5,7 @@ install rails:
 
 create app:
 
-`$rails _4.2.0_ new toy_app`
+`rails _4.2.0_ new toy_app`
 
 init git:
 
